@@ -9,3 +9,4 @@
 ![image](https://github.com/thunderbird/knowledgebase-issues/assets/45195/83d5517e-a5ae-46fb-9824-7092bf63598c)
 1. try `Normal password` with App password next
 1. That worked! OAuth2 probably didn't work because of TB changes required by Microsoft.
+1. Try sending and receiving email next

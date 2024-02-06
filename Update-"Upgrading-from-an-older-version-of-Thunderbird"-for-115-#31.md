@@ -14,3 +14,5 @@
 1. Added Jason and nemo :-)
 1. Try upgrade next
 1. Auto upgraded to 60.9.1
+1. Auto upgraded to 68.12
+1. Try sending and receiving emails and also check contacts

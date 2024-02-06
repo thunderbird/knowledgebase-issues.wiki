@@ -26,4 +26,4 @@
 1. Autoupgrade to 102.15.1
 1. Try sending and receiving emails and also check contacts
 1. That worked
-1. Autoupgrade to 115
+1. Autoupgrade to 115 FAILED !?!? Won't autoupgrade from 102.15.1 to 115.x?

@@ -11,3 +11,4 @@
 1. That worked! OAuth2 probably didn't work because of TB changes required by Microsoft.
 1. Try sending and receiving email next
 1. It worked! Try adding some contacts next
+1. Added Jason and nemo :-)

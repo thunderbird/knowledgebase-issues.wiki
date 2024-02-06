@@ -23,4 +23,4 @@
 1. Autoupgrade to 91.13
 1. Try sending and receiving emails and also check contacts
 1. That worked
-1. Autoupgrade to 102
+1. Autoupgrade to 102.15.1

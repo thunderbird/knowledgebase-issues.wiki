@@ -4,7 +4,8 @@
 1. downloaded it from https://ftp.mozilla.org/pub/thunderbird/releases/60.0/win64/en-US/
 1. Whoah I was able to install it in Windows 11 and it started up!
 1. Setup rtanglao2024 at hotmail
-1. Changed to Oauth2 from Normal Password
-1. OAuth2 didn't work:
+1. Changed to `OAuth2` from `Normal password`
+1. `OAuth2` didn't work:<br />
 ![image](https://github.com/thunderbird/knowledgebase-issues/assets/45195/83d5517e-a5ae-46fb-9824-7092bf63598c)
-1. try Normal password with App password next
+1. try `Normal password` with App password next
+1. That worked! OAuth2 probably didn't work because of TB changes required by Microsoft.

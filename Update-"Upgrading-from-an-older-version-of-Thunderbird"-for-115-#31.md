@@ -17,5 +17,5 @@
 1. Auto upgraded to 68.12.1
 1. Try sending and receiving emails and also check contacts
 1. That worked
-1. Autoupgrade to 78
+1. Autoupgrade to 78.14
 1. Try sending and receiving emails and also check contacts

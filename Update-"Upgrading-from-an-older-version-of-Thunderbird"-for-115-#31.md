@@ -13,3 +13,4 @@
 1. It worked! Try adding some contacts next
 1. Added Jason and nemo :-)
 1. Try upgrade next
+1. Auto upgraded to 60.9.1

@@ -27,3 +27,6 @@
 1. Try sending and receiving emails and also check contacts
 1. That worked
 1. Autoupgrade to 115 FAILED !?!? Won't autoupgrade from 102.15.1 to 115.x?
+1. @rob fixed some balrog rule and autoupgrade works
+1. once i upgraded to 115, i got the Oauth Prompt! So 102->115changes `Normal password` to `OAuth2`
+1. after entering OAuth2 password which is my hotmail.com password I was able to send and receive email!

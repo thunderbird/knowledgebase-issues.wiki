@@ -2,7 +2,9 @@
 
 1. Start with existing hotmail account rtanglao2024 AT hotmail.com
 1. Delete the account in Thunderbird
-1. Re-add it and see if if there is an issue
+1. Re-add it and see if if there is an issue with sending and receiving email
+
+### Results
 
 ## Bug 1881998 Can't Get Thunderbird to sync up Oauth For Outlook 365 SMTP Server
 * From https://bugzilla.mozilla.org/show_bug.cgi?id=1881998:

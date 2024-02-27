@@ -12,7 +12,8 @@
 
 * Incorrect Time of January 1st (see Screenshot below) caused the problem
 * Obscure edge case causes Thunderbird to improperly configure SMTP?
-* Some sort user error!??
+* Some sort of error caused by the Original Poster!??
+* add-ons, Anti-virus or other 3rd party software
 
 
 ## Bug 1881998 Can't Get Thunderbird to sync up Oauth For Outlook 365 SMTP Server

@@ -1,10 +1,19 @@
 ## Steps I am doing to try and reproduce
 
 1. Start with existing hotmail account rtanglao2024 AT hotmail.com
-1. Delete the account in Thunderbird
-1. Re-add it and see if if there is an issue with sending and receiving email
+1. Delete the account in Thunderbird 115, Windows 11 (hamburger > Account Settings > Remove Account)
+1. Re-add it and see if if there is an issue with sending and receiving email (Hamburgers > New Account > Existing Email; leave Password field empty; click Continue)
 
 ### Results
+* and of it course it worked 
+
+### Possible reasons for the Original Poster's error
+"I setup an Office 365 email address, but it messed up in the setup. I was able to OAuth Verify the incoming settings, but Thunderbird errored to before finalizing the smtp. " <-- IMAP or POP is fine but SMTP is misconfigured
+
+* Incorrect Time of January 1st (see Screenshot below) caused the problem
+* Obscure edge case causes Thunderbird to improperly configure SMTP?
+* Some sort user error!??
+
 
 ## Bug 1881998 Can't Get Thunderbird to sync up Oauth For Outlook 365 SMTP Server
 * From https://bugzilla.mozilla.org/show_bug.cgi?id=1881998:

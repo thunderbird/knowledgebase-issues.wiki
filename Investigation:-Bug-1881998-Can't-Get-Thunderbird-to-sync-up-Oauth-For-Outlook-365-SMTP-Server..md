@@ -1,0 +1,17 @@
+* From https://bugzilla.mozilla.org/show_bug.cgi?id=1881998:
+
+**QUOTE**
+
+Steps to reproduce:
+
+I tried to reauthorize Outlook 365 SMTP Server on an email account I had deleted and added back.
+
+Actual results:
+
+I setup an Office 365 email address, but it messed up in the setup. I was able to OAuth Verify the incoming settings, but Thunderbird errored to before finalizing the smtp. So when I send emails, they fail, it states, Password to send emails is incorrect, please update password. However, if I am using Oauth then I have to to login, but Thunderbird Does nothing. Deleting the Account, and SMTP Server and adding back does nothing for me. I think I have to delete the entire profile, and thunderbird and clear temp files and then try to reinstall. The pain is that I have 7 accounts, so I will have to do it again.
+
+Expected results:
+
+Email Sent, and it needed to verify outlook 365 oauth it would popup a browser page and I would be able to login and verify so that I can send emails with outlook 365's smtp server.
+
+**END QUOTE**

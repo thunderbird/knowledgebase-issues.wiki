@@ -1,6 +1,6 @@
 ## Steps I am doing to try and reproduce
 
-1. Start with existing hotmail account rtanglao2024 AT hotmail.co
+1. Start with existing hotmail account rtanglao2024 AT hotmail.com
 1. Delete the account in Thunderbird
 1. Re-add it and see if if there is an issue
 

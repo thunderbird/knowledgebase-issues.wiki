@@ -15,3 +15,6 @@ Expected results:
 Email Sent, and it needed to verify outlook 365 oauth it would popup a browser page and I would be able to login and verify so that I can send emails with outlook 365's smtp server.
 
 **END QUOTE**
+
+## Screenshot
+![image](https://github.com/thunderbird/knowledgebase-issues/assets/45195/dd21a788-7753-4193-89d3-9282369dfaae)
